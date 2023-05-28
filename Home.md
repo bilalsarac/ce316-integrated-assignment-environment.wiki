@@ -33,6 +33,9 @@ After the user created the project, set up the required steps for the assignment
 ***
 When the user wants to export a configuration, they will write the name of it and then click 'Export'. The text file of the configuration will come up to the place where you put the file. (e.x. Desktop)
 
+![image](https://github.com/bilalsarac/CE316-Project/assets/80422331/99fd0538-12a2-42a2-9596-89e44ffd9a4e)
+
+
 
 ### Processing Student Files
 
