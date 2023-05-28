@@ -26,7 +26,7 @@ In IAE, the main aim to create a project is every folder must contain .zip exten
 ### Configuring the Assignment 
 
 ***
-After the user created the project, set up the required steps for the assignment. This includes defining the compilation process and specifying the expected output. 
+After the user created the project, set up the required steps for the assignment. This includes defining the compilation process and specifying the expected output. Assignment path field must be a directory that includes zip file or files.
 
 ### Importing and Exporting Configurations
 
