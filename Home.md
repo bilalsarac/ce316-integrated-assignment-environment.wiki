@@ -3,7 +3,7 @@
 ***
 
 
-IAE (Integrated Assignment Environment) is an application for managing programming assignments. This application makes it easy to manage various programming tasks with different kinds of tools and configurations. It is designed to manage the assignments efficiently and without being time-consuming. In IAE, the user can compile the program, check the output, and compare the result and expected output whether it is correct or not. 
+IAE (Integrated Assignment Environment) is an application for managing programming assignments. This application makes it easy to manage various programming tasks with different kinds of tools and configurations. It is designed to evaluate the assignments efficiently and without being time-consuming. The program can extract, compile and run source codes in zip files from different students. The software can compile and run the outputs of the source code in 4 languages, java, python, c and cpp, and compare it with the desired output to see if the solution is correct.
 
 ### Main Page
 
