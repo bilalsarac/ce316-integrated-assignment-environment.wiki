@@ -56,6 +56,9 @@ Once the process is completed, the results will be seen on the screen. The outpu
 ***
 When the user wants to open the project, they can open whatever project they want to open by double-clicking on the first page in the part of the submission. 
 
+![image](https://github.com/bilalsarac/CE316-Project/assets/80422331/7aafb675-d72a-4a83-941f-91269c10edfe)
+
+
 ### Help and Support
 
 ***
